@@ -1,9 +1,9 @@
 ---
-name: logo-maker
+name: its-logo-time
 description: Use when anyone wants a logo or brand mark made, improved, judged, explained or delivered, from a first-timer's quick idea to paid client work. Covers wordmarks, monograms, symbols, emblems, app icons, favicons, channel and shop logos, logo redesigns, turning a rough or AI-generated logo into clean vector SVG, black, white and dark-background versions, logo file packages, brand guidelines, client briefs, concept presentations and learning logo design step by step. Use it even when the word logo is missing, such as "I need an icon for my shop", "make a brand for my business", "design something for my channel" or "why does my design look amateur". Not for illustrations, posters or full web pages, unless the logo is the part being worked on.
 ---
 
-# Logo maker
+# Its logo time
 
 A logo is a small, repeatable sign that people come to recognise. It is judged at 16 pixels, in one
 colour, by someone who gives it half a second. Most weak logos, and nearly all quick AI ones, fail for
