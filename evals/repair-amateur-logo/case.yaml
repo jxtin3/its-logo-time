@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: repair-amateur-logo
+expected_outcome: |
+  Explains live text, missing viewBox, thin line, gradient and fake holes as real-life effects, is honest that the idea is generic, and delivers a repaired version.
+context:
+  scaffold_script: place-files.sh

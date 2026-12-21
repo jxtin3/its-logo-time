@@ -1,0 +1,7 @@
+skia-pathops>=0.8
+uharfbuzz>=0.40
+fonttools>=4.50
+brotli
+pillow>=10.1
+numpy
+cairosvg

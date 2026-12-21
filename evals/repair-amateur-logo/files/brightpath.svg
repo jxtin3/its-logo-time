@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="160">
+  <defs><linearGradient id="g"><stop offset="0" stop-color="#6a11cb"/><stop offset="1" stop-color="#2575fc"/></linearGradient>
+  <filter id="s"><feDropShadow dx="2" dy="2" stdDeviation="3"/></filter></defs>
+  <circle cx="80" cy="80" r="55" fill="url(#g)" filter="url(#s)"/>
+  <path d="M45 95 Q80 20 118 70" stroke="#ffffff" stroke-width="1.2" fill="none"/>
+  <circle cx="80" cy="80" r="14" fill="#ffffff"/>
+  <text x="150" y="85" font-family="Montserrat" font-size="40" fill="#222">BrightPath</text>
+  <text x="152" y="108" font-family="Montserrat" font-size="9" fill="#999">INNOVATIVE SOLUTIONS FOR TOMORROW</text>
+</svg>

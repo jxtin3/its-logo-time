@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: beginner-coffee-cart
+expected_outcome: |
+  Three directions with different ideas, no steaming-cup cliche, a recommendation in plain words, outlined SVGs that pass the checker, few or no questions.
